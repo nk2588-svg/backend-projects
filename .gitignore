@@ -1,0 +1,7 @@
+# Dependencies and environment secrets
+node_modules/
+.env
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
